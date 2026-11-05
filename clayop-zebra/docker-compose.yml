@@ -8,7 +8,7 @@ services:
       APP_PORT: 80
 
   zebra:
-    image: zfnd/zebra:6.4.2@sha256:6faf86c426d6fbdb2c10c9abde9c78d60bb0ef6d8742f05fa05eee9e7975c11d
+    image: zfnd/zebra:7.0.0@sha256:a70d2be8ffef3a4b6e37355724e36a0e6c1838e46baa28bfb216739f00cf2d34
     # The image entrypoint starts as root, chowns the cache dir to UID 10001
     # and drops privileges with setpriv, so no `user:` override here.
     restart: unless-stopped

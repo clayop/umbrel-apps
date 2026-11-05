@@ -17,7 +17,7 @@ Zcash full node ([zebrad](https://zebra.zfnd.org/)) on Mainnet, validating only 
 
 | Service | Image | Role |
 |---|---|---|
-| `zebra` | `zfnd/zebra:6.4.2` (amd64 + arm64, pinned by digest) | Node. State in `${APP_DATA_DIR}/data/zebra` |
+| `zebra` | `zfnd/zebra:7.0.0` (amd64 + arm64, pinned by digest) | Node. State in `${APP_DATA_DIR}/data/zebra` |
 | `web` | `nginx:1.30-alpine` (pinned by digest) | Status page (via app_proxy) and authenticated RPC on the LAN |
 
 Ports on the host:
