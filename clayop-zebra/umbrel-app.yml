@@ -2,7 +2,7 @@ manifestVersion: 1
 id: clayop-zebra
 category: crypto
 name: Zebra
-version: "7.0.0"
+version: "7.1.0"
 tagline: Run a Zcash full node (zebrad), no mining
 icon: https://raw.githubusercontent.com/ZcashFoundation/zebra/main/book/theme/favicon.png
 description: >-
@@ -42,12 +42,13 @@ deterministicPassword: true
 submitter: clayop
 submission: ""
 releaseNotes: >-
-  Zebra 7.0.0 (zfnd/zebra multi-arch image, amd64 + arm64). Required: Zebra
-  6.4.2 stops running at block 3,540,768 (end of support) and Zcash Mainnet
-  activates NU7 at block 3,543,405, which 6.x does not support. The state
-  database is upgraded automatically from format v28 to v29 on first start
-  (no resync, but Zebra 6.x cannot read v29, so a downgrade needs a full
-  resync). Zebra 7.0.0 itself stops running about 56 days after its release.
+  Zebra 7.1.0 fixes 10 security issues, including initial sync stalls and
+  excessive memory use. It keeps the 7.0.0 database format, so upgrading
+  from 7.0.0 requires no migration or resync. Zebra 7.1.0 stops at Mainnet
+  block 3,662,944, expected around December 10, 2026.
+  Upgrading directly from Zebra 6.x upgrades the state database from v28 to
+  v29 automatically on first start. Returning to 6.x would require a full
+  resync.
   Earlier notes: 6.4.2 package revision 3:
   fixes app updates not reaching the status page and nginx config (umbrelOS
   re-copies only a few files on update, so they now live under hooks/); this
